@@ -8,16 +8,9 @@
 
 **Live Demo:** [https://youssefali2002.github.io/Bondi-Bootstrap5/](https://youssefali2002.github.io/Bondi-Bootstrap5/)
 
-## 📸 Screenshots
+## 📸 Screenshot
 
-| Section | Screenshot |
-|---------|------------|
-| Hero Section | ![Hero Section](screenshots/hero-section.png) |
-| Navigation | ![Navigation](screenshots/navigation.png) |
-| Portfolio | ![Portfolio](screenshots/portfolio.png) |
-| Services | ![Services](screenshots/services.png) |
-| Team | ![Team](screenshots/team.png) |
-| Blog | ![Blog](screenshots/blog.png) |
+![Bondi Project Preview](bondi-preview.png)
 
 ## 🎯 About
 
